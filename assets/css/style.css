@@ -1,0 +1,75 @@
+/* ==================== GLOBAL STYLES ==================== */
+body {
+    font-family: 'Kantumruy Pro', sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+.tracking-wider {
+    letter-spacing: 2px;
+}
+
+/* ==================== HERO SHOWCASE STYLE ==================== */
+.hero-main-img {
+    height: 420px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* ==================== CARD & IMAGE STYLE ==================== */
+.news-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none !important;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1) !important;
+}
+
+/* COMMENT-STYLE-រូបភាព៖ កំណត់ឱ្យរូបភាពពិតទាំងអស់ក្នុងកាតមានទំហំសមស្រប ស្អាតស្មើគ្នា */
+.news-img {
+    height: 190px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* ==================== NAVIGATION MENU BUTTONS ==================== */
+.category-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 0;
+}
+
+.nav-menu-btn {
+    background: none;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 6px 14px;
+    font-size: 14px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.nav-menu-btn:hover, .nav-menu-btn.active {
+    background-color: #ffc107;
+    color: #212529;
+    border-color: #ffc107;
+}
+
+/* Sticky Sidebar ឱ្យនៅថេរពេលអូសចុះក្រោម */
+.sticky-sidebar {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 90px;
+}
+
+.hover-link:hover {
+    color: #dc3545 !important;
+    text-decoration: underline !important;
+}

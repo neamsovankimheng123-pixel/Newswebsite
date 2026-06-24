@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>បណ្តាញព័ត៌មានឌីជីថលលំដាប់ជាតិ - NovaNest News</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Kantumruy Pro', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+
+    <header class="bg-gray-900 border-b border-gray-800 sticky top-0 z-50 backdrop-blur-md bg-opacity-90">
+        <div class="bg-amber-500 text-gray-950 text-xs py-1.5 px-4 font-bold overflow-hidden whitespace-nowrap relative flex items-center">
+            <span class="bg-red-600 text-white px-2 py-0.5 rounded text-[10px] uppercase mr-3 animate-pulse shadow-md">Breaking</span>
+            <marquee behavior="scroll" direction="left" class="w-full">
+                ជំនួបកំពូលរវាងកម្ពុជា និងរុស្ស៊ី បើកទំព័រប្រវត្តិសាស្ត្រថ្មីនៃកិច្ចសហប្រតិបត្តិការសកលសម្រាប់ឆ្នាំ២០២៦... ទីផ្សារមាសអន្តរជាតិបន្តប្រែប្រួលខ្លាំង... ការប្រកួតបាល់ទាត់ពានរង្វាន់អឺរ៉ុបឈានដល់វគ្គផ្តាច់ព្រ័ត្រ...
+            </marquee>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <a href="#" class="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-600 bg-clip-text text-transparent tracking-widest hover:opacity-90 transition">
+                    NOVANEST NEWS
+                </a>
+                <span class="hidden sm:inline-block bg-gray-800 text-gray-400 text-[10px] px-2.5 py-1 rounded-full border border-gray-700">
+                    ផ្សាយបន្តផ្ទាល់ ២4ម៉ោង
+                </span>
+            </div>
+
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold tracking-wide text-gray-400">
+                <a href="#hero-section" class="text-amber-400 border-b-2 border-amber-400 pb-1">ព័ត៌មានពិសេស</a>
+                <a href="#diplomacy-section" class="hover:text-amber-400 hover:border-b-2 hover:border-amber-400 pb-1 transition duration-200">នយោបាយ&ការទូត</a>
+                <a href="#military-section" class="hover:text-amber-400 hover:border-b-2 hover:border-amber-400 pb-1 transition duration-200">យោធា&សន្តិសុខ</a>
+                <a href="#economy-section" class="hover:text-amber-400 hover:border-b-2 hover:border-amber-400 pb-1 transition duration-200">សេដ្ឋកិច្ច</a>
+                <a href="#tech-section" class="hover:text-amber-400 hover:border-b-2 hover:border-amber-400 pb-1 transition duration-200">បច្ចេកវិទ្យា</a>
+                <a href="#sports-section" class="hover:text-amber-400 hover:border-b-2 hover:border-amber-400 pb-1 transition duration-200">កីឡា</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <button class="p-2 rounded-full bg-gray-800 hover:bg-gray-700 text-gray-300 transition">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                </button>
+                <a href="#contact" class="hidden md:inline-block bg-amber-500 hover:bg-amber-600 text-gray-950 font-bold text-xs px-4 py-2 rounded-lg transition shadow-lg">
+                    ជាវព្រឹត្តិបត្រព័ត៌មាន
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16 flex-grow">
+
+        <section id="hero-section" class="grid grid-cols-1 lg:grid-cols-3 gap-6 bg-gray-900 p-5 rounded-2xl border border-gray-800 shadow-2xl relative">
+            
+            <div onclick="openNews('ជំនួបប្រវត្តិសាស្ត្រ៖ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត ជួបពិភាក្សាការងារទ្វេភាគីជាមួយប្រធានាធិបតីរុស្ស៊ី លោក វ្ល៉ាឌីមៀ ពូទីន', 'នៅក្នុងដំណើរបំពេញទស្សនកិច្ចផ្លូវការជាប្រវត្តិសាស្ត្រ ថ្នាក់ដឹកនាំកំពូលទាំងពីរបានបើកកិច្ចពិភាក្សាការងារយ៉ាងស៊ីជម្រៅ ក្នុងបំណងពង្រឹងកិច្ចសហប្រតិបត្តិការលើវិស័យសេដ្ឋកិច្ច ពាណិជ្ជកម្ម ការវិនិយោគ សន្តិសុខ និងការផ្លាស់ប្តូរវប្បធម៌រវាងប្រជាជាតិទាំងពីរឱ្យកាន់តែរឹងមាំទ្វេដងសម្រាប់ឆ្នាំ២០២៦នេះ។', 'https://image.freshnewsasia.com/2021/2026/06/fn-2026-06-19-00-36-41-637.jpg')" 
+                 class="lg:col-span-2 relative rounded-xl overflow-hidden min-h-[420px] group border border-gray-800 cursor-pointer">
+                
+                <img src="https://image.freshnewsasia.com/2021/2026/06/fn-2026-06-19-04-38-47-554.jpg" 
+                     class="hidden w-full h-full object-cover group-hover:scale-105 transition duration-500" 
+                     alt="ជំនួបប្រវត្តិសាស្ត្រ">
+                
+                <img src="https://image.freshnewsasia.com/2021/2026/06/fn-2026-06-19-00-36-41-637.jpg" 
+                     alt="ជំនួបរវាង សម្តេចធិបតី ហ៊ុន ម៉ាណែត និង លោក វ្ល៉ាឌីមៀ ពូទីន" 
+                     class="w-full h-full object-cover object-top transform group-hover:scale-105 transition duration-700 brightness-[0.4]" />
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-gray-950 via-gray-950/50 to-transparent flex flex-col justify-end p-6 md:p-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-red-600 text-white text-[11px] px-3 py-0.5 rounded-full font-bold uppercase tracking-wider animate-pulse">ព័ត៌មានជាតិពិសេស</span>
+                            <span class="text-xs text-amber-400 font-medium">កិច្ចការបរទេស និងទំនាក់ទំនងការទូតកំពូល</span>
+                        </div>
+                        <h1 class="text-2xl md:text-4xl font-extrabold text-white leading-tight group-hover:text-amber-400 transition duration-300">
+                            ជំនួបប្រវត្តិសាស្ត្រ៖ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត ជួបពិភាក្សាការងារទ្វេភាគីជាមួយប្រធានាធិបតីរុស្ស៊ី លោក វ្ល៉ាឌីមៀ ពូទីន
+                        </h1>
+                        <p class="text-gray-300 text-sm md:text-base line-clamp-3 font-light max-w-4xl">
+                            នៅក្នុងដំណើរបំពេញទស្សនកិច្ចផ្លូវការជាប្រវត្តិសាស្ត្រ ថ្នាក់ដឹកនាំកំពូលទាំងពីរបានបើកកិច្ចពិភាក្សាការងារយ៉ាងស៊ីជម្រៅ ក្នុងបំណងពង្រឹងកិច្ចសហប្រតិបត្តិការលើវិស័យសេដ្ឋកិច្ច ពាណិជ្ជកម្ម ការវិនិយោគ សន្តិសុខ និងការផ្លាស់ប្តូរវប្បធម៌រវាងប្រជាជាតិទាំងពីរឱ្យកាន់តែរឹងមាំទ្វេដងសម្រាប់ឆ្នាំ២០២៦នេះ។
+                        </p>
+                        <div class="pt-2 flex items-center gap-2 text-amber-400 text-xs md:text-sm font-bold group-hover:underline">
+                            ចូលអានព័ត៌មានលម្អិតទាំងស្រុង
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transform group-hover:translate-x-1.5 transition" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7" /></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-4 flex flex-col justify-between">
+                <div class="border-b border-gray-800 pb-2">
+                    <h2 class="text-xs font-bold text-amber-400 flex items-center gap-2 uppercase tracking-widest">
+                        <span class="w-1.5 h-4 bg-amber-500 rounded-full"></span> ព្រឹត្តិការណ៍ពេញនិយមនារាត្រីនេះ
+                    </h2>
+                </div>
+
+                <div onclick="openNews('លទ្ធផលជាផ្លែផ្កានៃកិច្ចប្រជុំកំពូលអាស៊ាន និងការលើកកម្ពស់សេដ្ឋកិច្ចតំបន់', 'កិច្ចប្រជុំកំពូលអាស៊ានប្រចាំឆ្នាំ២០២៦ បានបញ្ចប់ទៅដោយជោគជ័យ ជាមួយការចុះហត្ថលេខាលើកិច្ចព្រមព្រៀងយុទ្ធសាស្ត្រថ្មីៗជាច្រើនក្នុងការពង្រឹងស្ថិរភាពហិរញ្ញវត្ថុ ការសម្របសម្រួលពាណិជ្ជកម្មឆ្លងដែនតាមប្រព័ន្ធឌីជីថល និងការបង្កើនខ្សែច្រវាក់ផ្គត់ផ្គង់តំបន់ឱ្យកាន់តែរឹងមាំប្រឈមនឹងវិបត្តិសេដ្ឋកិច្ចសកល។', 'https://theaseanmagazine.asean.org/files/media/2026/01/issue47-6-1.jpg')" 
+                     class="flex gap-3 p-2 rounded-xl hover:bg-gray-800/40 transition group border border-transparent hover:border-gray-800 cursor-pointer">
+                    <div class="w-28 h-20 rounded-lg overflow-hidden bg-gray-800 flex-shrink-0">
+                        <img src="https://theaseanmagazine.asean.org/files/media/2026/01/issue47-6-1.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="កិច្ចប្រជុំកំពូល">
+                    </div>
+                    <div class="flex flex-col justify-between py-0.5">
+                        <h3 class="text-xs font-bold text-gray-200 group-hover:text-amber-400 transition line-clamp-2 leading-relaxed">
+                            លទ្ធផលជាផ្លែផ្កានៃកិច្ចប្រជុំកំពូលអាស៊ាន និងការលើកកម្ពស់សេដ្ឋកិច្ចតំបន់
+                        </h3>
+                        <span class="text-[10px] text-gray-500 font-medium">២ ម៉ោងមុន • ព័ត៌មានអន្តរជាតិ</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការវិវត្តឌីជីថល៖ ប្រព័ន្ធសុវត្ថិភាពទិន្នន័យទំនើប និងការការពារបណ្តាញព័ត៌មានជាតិ', 'រដ្ឋាភិបាលបានប្រកាសដាក់ឱ្យប្រើប្រាស់នូវមជ្ឈមណ្ឌលទិន្នន័យ (Data Center) កម្រិតសុវត្ថិភាពខ្ពស់ជំនាន់ថ្មី ដើម្បីការពារហេដ្ឋារចនាសម្ព័ន្ធព័ត៌មានវិទ្យារបស់ជាតិ ពីការគំរាមកំហែង និងការវាយប្រហារតាមបណ្តាញអ៊ីនធឺណិត (Cyberattacks) ពីខាងក្រៅ ដែលធានាបាននូវការសម្ងាត់ និងសុវត្ថិភាពទិន្នន័យពលរដ្ឋទាំងស្រុង។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBwfC7u9r8pRt4msw6PbY1avFBZVNLQwoVLgkbQiU8LUT3zpvIjOcFWvs&s=10')" 
+                     class="flex gap-3 p-2 rounded-xl hover:bg-gray-800/40 transition group border border-transparent hover:border-gray-800 cursor-pointer">
+                    <div class="w-28 h-20 rounded-lg overflow-hidden bg-gray-800 flex-shrink-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBwfC7u9r8pRt4msw6PbY1avFBZVNLQwoVLgkbQiU8LUT3zpvIjOcFWvs&s=10" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="ប្រព័ន្ធសុវត្ថិភាព">
+                    </div>
+                    <div class="flex flex-col justify-between py-0.5">
+                        <h3 class="text-xs font-bold text-gray-200 group-hover:text-amber-400 transition line-clamp-2 leading-relaxed">
+                            ការវិវត្តឌីជីថល៖ ប្រព័ន្ធសុវត្ថិភាពទិន្នន័យទំនើប និងការការពារបណ្តាញព័ត៌មានជាតិ
+                        </h3>
+                        <span class="text-[10px] text-gray-500 font-medium">៤ ម៉ោងមុន • បច្ចេកវិទ្យា</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('តម្លៃមាស និងទីផ្សារហិរញ្ញវត្ថុសកលលោកបន្តមានការប្រែប្រួលខ្លាំងគួរឱ្យកត់សម្គាល់', 'ទីផ្សារហិរញ្ញវត្ថុសកលលោក និងតម្លៃមាសអន្តរជាតិបានហក់ឡើងដល់កម្រិតកំពូលថ្មីមួយទៀត ឆ្លើយតបទៅនឹងភាពមិនច្បាស់លាស់នៃនយោបាយសេដ្ឋកិច្ចពិភពលោក និងការប្រែប្រួលអត្រាការប្រាក់ពីធនាគារកណ្ដាលធំៗ។ អ្នកជំនាញណែនាំឱ្យវិនិយោគិនមានការប្រុងប្រយ័ត្នខ្ពស់ក្នុងការជួញដូរនាអំឡុងសប្ដាហ៍នេះ។', 'https://thumbs.dreamstime.com/b/gold-bars-stock-chart-price-charts-golden-coins-exchange-market-active-trading-forex-crypto-analytics-cyber-graph-bitcoin-294108318.jpg')" 
+                     class="flex gap-3 p-2 rounded-xl hover:bg-gray-800/40 transition group border border-transparent hover:border-gray-800 cursor-pointer">
+                    <div class="w-28 h-20 rounded-lg overflow-hidden bg-gray-800 flex-shrink-0">
+                        <img src="https://thumbs.dreamstime.com/b/gold-bars-stock-chart-price-charts-golden-coins-exchange-market-active-trading-forex-crypto-analytics-cyber-graph-bitcoin-294108318.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="ទីផ្សារមាស">
+                    </div>
+                    <div class="flex flex-col justify-between py-0.5">
+                        <h3 class="text-xs font-bold text-gray-200 group-hover:text-amber-400 transition line-clamp-2 leading-relaxed">
+                            តម្លៃមាស និងទីផ្សារហិរញ្ញវត្ថុសកលលោកបន្តមានការប្រែប្រួលខ្លាំងគួរឱ្យកត់សម្គាល់
+                        </h3>
+                        <span class="text-[10px] text-gray-500 font-medium">៦ ម៉ោងមុន • សេដ្ឋកិច្ច</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ជំនួបបាល់ទាត់ពានរង្វាន់អន្តរជាតិ៖ ការវិភាគមុនការប្រកួតដ៏ស្វិតស្វាញនារាត្រីនេះ', 'ការវិភាគស៊ីជម្រៅពីទម្រង់លេង និងយុទ្ធសាស្ត្ររបស់ក្រុមខ្លាំងៗ មុនជំនួបបើកឆាកវគ្គរង្វង់ចុងក្រោយនៃពានរង្វាន់អឺរ៉ុប។ គ្រូបង្វឹកទាំងសងខាងបានត្រៀមជម្រើសជើងខ្លាំង និងប្រព័ន្ធការពារយ៉ាងណែនក្រាស់ ដើម្បីដណ្ដើមយក ៣ ពិន្ទុដ៏មានតម្លៃបំផុតប្រចាំរាត្រី។', 'https://i.pinimg.com/736x/f3/52/7f/f3527fa06134cfcaeffaa7d729069f52.jpg')" 
+                     class="flex gap-3 p-2 rounded-xl hover:bg-gray-800/40 transition group border border-transparent hover:border-gray-800 cursor-pointer">
+                    <div class="w-28 h-20 rounded-lg overflow-hidden bg-gray-800 flex-shrink-0">
+                        <img src="https://i.pinimg.com/736x/f3/52/7f/f3527fa06134cfcaeffaa7d729069f52.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-300" alt="បាល់ទាត់">
+                    </div>
+                    <div class="flex flex-col justify-between py-0.5">
+                        <h3 class="text-xs font-bold text-gray-200 group-hover:text-amber-400 transition line-clamp-2 leading-relaxed">
+                            ជំនួបបាល់ទាត់ពានរង្វាន់អន្តរជាតិ៖ ការវិភាគមុនការប្រកួតដ៏ស្វិតស្វាញនារាត្រីនេះ
+                        </h3>
+                        <span class="text-[10px] text-gray-500 font-medium">៧ ម៉ោងមុន • កីឡា</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diplomacy-section" class="space-y-6">
+            <div class="border-b border-gray-800 pb-3 flex justify-between items-end">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1.5 h-6 bg-amber-500 rounded-full"></span> ទំនាក់ទំនងអន្តរជាតិ និងការទូតជាន់ខ្ពស់
+                </h2>
+                <a href="#more-diplomacy" class="text-xs text-amber-400 hover:underline">មើលទាំងអស់</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div onclick="openNews('កម្ពុជា និងបណ្តាប្រទេសអឺរ៉ុប ចុះហត្ថលេខាលើកិច្ចព្រមព្រៀងពាណិជ្ជកម្មសេរីថ្មី', 'កិច្ចព្រមព្រៀងពាណិជ្ជកម្មសេរីថ្មីនេះ នឹងបើកផ្លូវយ៉ាងទូលំទូលាយឱ្យទំនិញកសិកម្ម និងឧស្សាហកម្មកែច្នៃរបស់កម្ពុជា អាចនាំចេញទៅកាន់ទីផ្សារបណ្តាប្រទេសអឺរ៉ុបដោយទទួលបានការអនុគ្រោះពន្ធសូន្យភាគរយ ដែលជាកាតាលីករដ៏សំខាន់ក្នុងការជំរុញទំហំពាណិជ្ជកម្មជាតិឱ្យហក់ឡើងទ្វេដង។', 'https://miro.medium.com/1*5dLoibo_6WWFlWsCccq7gA.jpeg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/40 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://miro.medium.com/1*5dLoibo_6WWFlWsCccq7gA.jpeg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Diplomacy">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">កិច្ចសហប្រតិបត្តិការ</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            កម្ពុជា និងបណ្តាប្រទេសអឺរ៉ុប ចុះហត្ថលេខាលើកិច្ចព្រមព្រៀងពាណិជ្ជកម្មសេរីថ្មី
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-2 font-light">
+                            កិច្ចព្រមព្រៀងនេះនឹងបើកផ្លូវឱ្យទំនិញកសិកម្មរបស់កម្ពុជាអាចនាំចេញទៅកាន់ទីផ្សារអឺរ៉ុបដោយពន្ធសូន្យភាគរយ ចាប់ពីពាក់កណ្ដាលឆ្នាំនេះតទៅ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-2">១ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('តំណាងកម្ពុជាថ្លែងការណ៍នៅមហាសន្និបាតអង្គការសហប្រជាជាតិស្តីពីការប្រែប្រួលអាកាសធាតុ', 'នៅក្នុងមហាសន្និបាតអង្គការសហប្រជាជាតិ តំណាងជាន់ខ្ពស់កម្ពុជាបានលើកឡើងពីផលប៉ះពាល់ធ្ងន់ធ្ងរនៃបម្រែបម្រួលអាកាសធាតុមកលើប្រទេសកំពុងអភិវឌ្ឍន៍ និងបានអំពាវនាវឱ្យមានយន្តការហិរញ្ញប្បទានបៃតងប្រកបដោយសមធម៌ពីរដ្ឋាភិបាលនៃប្រទេសអ្នកមាន ដើម្បីរួមគ្នាដោះស្រាយវិស័យបរិស្ថានសកល។', 'https://images.stockcake.com/public/3/d/f/3dfada7d-1f66-4f5c-9870-88f77cf9b6e7_large/united-nations-assembly-stockcake.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/40 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://images.stockcake.com/public/3/d/f/3dfada7d-1f66-4f5c-9870-88f77cf9b6e7_large/united-nations-assembly-stockcake.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="UN">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">អង្គការសហប្រជាជាតិ</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            តំណាងកម្ពុជាថ្លែងការណ៍នៅមហាសន្និបាតអង្គការសហប្រជាជាតិស្តីពីការប្រែប្រួលអាកាសធាតុ
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-2 font-light">
+                            កម្ពុជាបានអំពាវនាវឱ្យប្រទេសអភិវឌ្ឍន៍បង្កើនកញ្ចប់ថវិកាជំនួយដើម្បីជួយដល់ប្រទេសកំពុងអភិវឌ្ឍន៍ក្នុងការទប់ទល់នឹងគ្រោះធម្មជាតិ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-2">២ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការបើកស្ថានទូតថ្មីរបស់ប្រទេសជប៉ុនប្រចាំនៅកម្ពុជាដើម្បីពង្រីកទិដ្ឋាការទេសចរណ៍', 'ទំនាក់ទំនងការទូតរវាងកម្ពុជា និងជប៉ុនបានឈានដល់កម្រិតកំពូលថ្មីមួយទៀត តាមរយៈការសម្ពោធបើកដំណើរការអគារស្ថានទូតថ្មីទំនើប ដែលនឹងផ្ដល់ភាពងាយស្រួល លឿនរហ័ស ក្នុងការរៀបចំឯកសារទិដ្ឋាការ (Visa) សម្រាប់និស្សិតសិក្សាអាហារូបករណ៍ អ្នកវិនិយោគ និងភ្ញៀវទេសចរខ្មែរ។', 'https://thumbs.dreamstime.com/b/japan-cambodia-table-flags-isolated-white-d-rendering-japan-cambodia-table-flags-isolated-white-background-d-178809619.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/40 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://thumbs.dreamstime.com/b/japan-cambodia-table-flags-isolated-white-d-rendering-japan-cambodia-table-flags-isolated-white-background-d-178809619.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Embassy">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">កិច្ចការទូត</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            ការបើកស្ថានទូតថ្មីរបស់ប្រទេសជប៉ុនប្រចាំនៅកម្ពុជាដើម្បីពង្រីកទិដ្ឋាការទេសចរណ៍
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-2 font-light">
+                            តាមរយៈស្ថានទូតថ្មីនេះ ដំណើរការនៃការស្នើសុំទិដ្ឋាការ (Visa) ទៅកាន់ប្រទេសជប៉ុននឹងមានភាពងាយស្រួល និងរហ័សជាងមុនឆ្ងាយ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-2">៣ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="military-section" class="space-y-6">
+            <div class="border-b border-gray-800 pb-3 flex justify-between items-end">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1.5 h-6 bg-red-600 rounded-full"></span> យោធា សន្តិសុខ និងយុទ្ធសាស្ត្រការពារជាតិសកល
+                </h2>
+                <a href="#more-military" class="text-xs text-red-500 hover:underline">មើលទាំងអស់</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div onclick="openNews('ការដាក់ពង្រាយប្រព័ន្ធរ៉ាដាព្រមានមុនកម្រិតខ្ពស់ ដើម្បីពង្រឹងសន្តិសុខដែនអាកាសតំបន់អាស៊ី', 'ប្រព័ន្ធការពារដែនអាកាសជំនាន់ថ្មីនេះ អាចស្កែន និងរកឃើញវត្ថុហោះហើរក្នុងល្បឿនលឿនជាងសំឡេង (Hypersonic) ក្នុងចម្ងាយឆ្ងាយ ដើម្បីធានាបាននូវការការពារបណ្តាញសន្តិសុខជាតិកម្រិតខ្ពស់។', 'https://thedefensepost.com/wp-content/uploads/2023/10/LTAMDS-029RT1-PEO-22-018.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-red-600/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://thedefensepost.com/wp-content/uploads/2023/10/LTAMDS-029RT1-PEO-22-018.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Radar System">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-red-500 font-bold uppercase tracking-wider">បច្ចេកវិទ្យាយោធា</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-red-400 transition line-clamp-2">
+                            ការដាក់ពង្រាយប្រព័ន្ធរ៉ាដាព្រមានមុនកម្រិតខ្ពស់ ដើម្បីពង្រឹងសន្តិសុខដែនអាកាសតំបន់អាស៊ី
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            ប្រព័ន្ធការពារដែនអាកាសជំនាន់ថ្មីនេះ អាចស្កែន និងរកឃើញវត្ថុហោះហើរក្នុងល្បឿនលឿនជាងសំឡេង (Hypersonic) ក្នុងចម្ងាយឆ្ងាយ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">៥ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('សមយុទ្ធយោធាពហុជាតិខ្នាតធំចាប់ផ្តើមជាផ្លូវការ ផ្តោតលើប្រតិបត្តិការសង្គ្រោះនិងប្រឆាំងភេរវកម្ម', 'កងទ័ពមកពីប្រទេសជាង ១០ បានចូលរួមបង្ហាញសមត្ថភាពយុទ្ធសាស្ត្រ និងការប្រើប្រាស់អាវុធយុទ្ធភណ្ឌទំនើបៗនៅលើសមរភូមិបាញ់ស៊ីប ដើម្បីពង្រឹងសមត្ថភាពការងាររួមគ្នា។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7_Z1tXwzx4newv_MztVBXo7O7bzLCGFjdjsxy4cfCKMoXPVTo6Tb3fE8&s=10')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-red-600/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7_Z1tXwzx4newv_MztVBXo7O7bzLCGFjdjsxy4cfCKMoXPVTo6Tb3fE8&s=10" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Military Exercise">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-red-500 font-bold uppercase tracking-wider">សមយុទ្ធរួមគ្នា</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-red-400 transition line-clamp-2">
+                            សមយុទ្ធយោធាពហុជាតិខ្នាតធំចាប់ផ្តើមជាផ្លូវការ ផ្តោតលើប្រតិបត្តិការសង្គ្រោះនិងប្រឆាំងភេរវកម្ម
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            កងទ័ពមកពីប្រទេសជាង ១០ បានចូលរួមបង្ហាញសមត្ថភាពយុទ្ធសាស្ត្រ និងការប្រើប្រាស់អាវុធយុទ្ធភណ្ឌទំនើបៗនៅលើសមរភូមិបាញ់ស៊ីប។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">១២ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការបង្កើនការល្បាតរួមគ្នានៅដែនទឹកអន្តរជាតិ ដើម្បីធានាសុវត្ថិភាពនាវាដឹកជញ្ជូនពាណិជ្ជកម្មសកល', 'ដើម្បីទប់ស្កាត់ការគំរាមកំហែងពីក្រុមចោរសមុទ្រ ក្រុមការងារចម្រុះបានដាក់ពង្រាយនាវាបំផ្លាញ (Destroyers) បន្ថែមក្នុងតំបន់យុទ្ធសាស្ត្រដើម្បីរក្សាសន្តិសុខលម្ហសមុទ្រទាំងស្រុង។', 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/DDG-125_acceptance_trials.jpg/1280px-DDG-125_acceptance_trials.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-red-600/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/DDG-125_acceptance_trials.jpg/1280px-DDG-125_acceptance_trials.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Warship">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-red-500 font-bold uppercase tracking-wider">សន្តិសុខលម្ហសមុទ្រ</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-red-400 transition line-clamp-2">
+                            ការបង្កើនការល្បាតរួមគ្នានៅដែនទឹកអន្តរជាតិ ដើម្បីធានាសុវត្ថិភាពនាវាដឹកជញ្ជូនពាណិជ្ជកម្មសកល
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            ដើម្បីទប់ស្កាត់ការគំរាមកំហែងពីក្រុមចោរសមុទ្រ ក្រុមការងារចម្រុះបានដាក់ពង្រាយនាវាបំផ្លាញ (Destroyers) បន្ថែមក្នុងតំបន់យុទ្ធសាស្ត្រ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">១ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការអភិវឌ្ឍន៍យន្តហោះគ្មានមនុស្សបើក (UAV) ជំនាន់ថ្មី ដែលមានសមត្ថភាពគេចផុតពីប្រព័ន្ធរ៉ាដាស្កែន', 'បច្ចេកវិទ្យា Stealth ដ្រូនថ្មីនេះ ត្រូវបានរចនាឡើងសម្រាប់ប្រតិបត្តិការស៊ើបការណ៍សម្ងាត់ជម្រៅជ្រៅ និងប្រមូលទិន្នន័យទាន់ហេតុការណ៍ប្រកបដោយប្រសិទ្ធភាពខ្ពស់។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH_wF5dchvwdwFysu7gI3oA_HfU0zsks2tJjcqqZFtg&s')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-red-600/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBH_wF5dchvwdwFysu7gI3oA_HfU0zsks2tJjcqqZFtg&s" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Military Drone">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-red-500 font-bold uppercase tracking-wider">ដ្រូនយុទ្ធសាស្ត្រ</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-red-400 transition line-clamp-2">
+                            ការអភិវឌ្ឍន៍យន្តហោះគ្មានមនុស្សបើក (UAV) ជំនាន់ថ្មី ដែលមានសមត្ថភាពគេចផុតពីប្រព័ន្ធរ៉ាដាស្កែន
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            បច្ចេកវិទ្យា Stealth ដ្រូនថ្មីនេះ ត្រូវបានរចនាឡើងសម្រាប់ប្រតិបត្តិការស៊ើបការណ៍សម្ងាត់ជម្រៅជ្រៅ និងប្រមូលទិន្នន័យទាន់ហេតុការណ៍។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">២ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="economy-section" class="space-y-6">
+            <div class="border-b border-gray-800 pb-3 flex justify-between items-end">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1.5 h-6 bg-green-500 rounded-full"></span> សេដ្ឋកិច្ច វិនិយោគ និងទីផ្សារហិរញ្ញវត្ថុ
+                </h2>
+                <a href="#more-economy" class="text-xs text-green-500 hover:underline">មើលទាំងអស់</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div onclick="openNews('សន្ទស្សន៍ភាគហ៊ុនសកលហក់ឡើងខ្ពស់ត្រដែត បន្ទាប់ពីធនាគារកណ្តាលប្រកាសបញ្ចុះអត្រាការប្រាក់', 'ការសម្រេចចិត្តដ៏គួរឱ្យភ្ញាក់ផ្អើលនេះ បានជម្រុញទំនុកចិត្តវិនិយោគិនឡើងវិញ បង្កើតចរន្តសាច់ប្រាក់រាប់ពាន់លានដុល្លារចូលទៅក្នុងទីផ្សារបច្ចេកវិទ្យា និងឧស្សាហកម្មខ្នាតធំ។', 'https://images.presentationgo.com/2025/05/rising-stock-chart-tablet.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-green-500/40 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://images.presentationgo.com/2025/05/rising-stock-chart-tablet.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Stock Market">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-green-500 font-bold uppercase tracking-wider">ទីផ្សារភាគហ៊ុន</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-green-400 transition line-clamp-2">
+                            សន្ទស្សន៍ភាគហ៊ុនសកលហក់ឡើងខ្ពស់ត្រដែត បន្ទាប់ពីធនាគារកណ្តាលប្រកាសបញ្ចុះអត្រាការប្រាក់
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-3 font-light">
+                            ការសម្រេចចិត្តដ៏គួរឱ្យភ្ញាក់ផ្អើលនេះ បានជម្រុញទំនុកចិត្តវិនិយោគិនឡើងវិញ បង្កើតចរន្តសាច់ប្រាក់រាប់ពាន់លានដុល្លារចូលទៅក្នុងទីផ្សារបច្ចេកវិទ្យា និងឧស្សាហកម្មខ្នាតធំ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">៣ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ទំហំពាណិជ្ជកម្មទ្វេភាគីរវាងកម្ពុជា និងដៃគូអាស៊ាន កើនឡើងរហូតដល់ ១៥% ក្នុងត្រីមាសទីមួយ', 'របាយការណ៍ក្រសួងពាណិជ្ជកម្មបានបង្ហាញថា ការនាំចេញផលិតផលកាត់ដេរ គ្រឿងបង្គុំអេឡិចត្រូនិក និងកសិផល បានដើរតួនាទីយ៉ាងសំខាន់ក្នុងការជំរុញកំណើនសេដ្ឋកិច្ចជាតិនៅឆ្នាំ២០២៦។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZD8ieJ6fpkTJLookJlJk2bsh1ThNwfm2DeKYtRorOT_SAeqXUgelE5eJT&s=10')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-green-500/40 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZD8ieJ6fpkTJLookJlJk2bsh1ThNwfm2DeKYtRorOT_SAeqXUgelE5eJT&s=10" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Logistics">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-green-500 font-bold uppercase tracking-wider">ពាណិជ្ជកម្មអន្តរជាតិ</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-green-400 transition line-clamp-2">
+                            ទំហំពាណិជ្ជកម្មទ្វេភាគីរវាងកម្ពុជា និងដៃគូអាស៊ាន កើនឡើងរហូតដល់ ១៥% ក្នុងត្រីមាសទីមួយ
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-3 font-light">
+                            របាយការណ៍ក្រសួងពាណិជ្ជកម្មបានបង្ហាញថា ការនាំចេញផលិតផលកាត់ដេរ គ្រឿងបង្គុំអេឡិចត្រូនិក និងកសិផល បានដើរតួនាទីយ៉ាងសំខាន់ក្នុងការជំរុញកំណើនសេដ្ឋកិច្ចជាតិនៅឆ្នាំ២០២៦។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">៨ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ក្រុមហ៊ុនយក្សអន្តរជាតិប្រកាសបោះទុន ៥០០លានដុល្លារ លើគម្រោងថាមពលកកើតឡើងវិញនៅកម្ពុជា', 'គម្រោងបង្កើតស្ថានីយផលិតអគ្គិសនីដើរដោយពន្លឺព្រះអាទិត្យខ្នាតធំនេះ នឹងជួយកាត់បន្ថយថ្លៃដើមប្រើប្រាស់អគ្គិសនីក្នុងវិស័យឧស្សាហកម្ម និងគាំទ្រដល់បរិស្ថានប្រកបដោយនិរន្តរភាព។', 'https://www.shutterstock.com/image-photo/clean-energy-transportation-wind-turbine-260nw-2460260159.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-green-500/40 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://www.shutterstock.com/image-photo/clean-energy-transportation-wind-turbine-260nw-2460260159.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Renewable Energy">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-green-500 font-bold uppercase tracking-wider">ការវិនិយោគបៃតង</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-green-400 transition line-clamp-2">
+                            ក្រុមហ៊ុនយក្សអន្តរជាតិប្រកាសបោះទុន ៥០០លានដុល្លារ លើគម្រោងថាមពលកកើតឡើងវិញនៅកម្ពុជា
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-3 font-light">
+                            គម្រោងបង្កើតស្ថានីយផលិតអគ្គិសនីដើរដោយពន្លឺព្រះអាទិត្យខ្នាតធំនេះ នឹងជួយកាត់បន្ថយថ្លៃដើមប្រើប្រាស់អគ្គិសនីក្នុងវិស័យឧស្សាហកម្ម និងគាំទ្រដល់បរិស្ថានប្រកបដោយនិរន្តរភាព។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">១ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="tech-section" class="space-y-6">
+            <div class="border-b border-gray-800 pb-3 flex justify-between items-end">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1.5 h-6 bg-amber-500 rounded-full"></span> ផ្នែកបច្ចេកវិទ្យា ឌីជីថល និងវិទ្យាសាស្ត្រកុំព្យូទ័រ
+                </h2>
+                <span class="text-xs text-amber-500">គម្រោងនិស្សិត Norton University</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div onclick="openNews('NovaNest Platform៖ ការរចនាវេទិកា E-Market គំរូដោយក្រុមនិស្សិតជំនាញវិទ្យាសាស្ត្រកុំព្យូទ័រ', 'និស្សិតសាកលវិទ្យាល័យន័រតុន បានរួមគ្នាអភិវឌ្ឍគេហទំព័រពាណិជ្ជកម្មអនឡាញ ដែលមានចំណុចប្រទាក់ (UI) ឆ្លើយតបបានយ៉ាងល្អជាមួយគ្រប់ទម្រង់អេក្រង់។', 'https://i.ytimg.com/vi/sr397W9mmfk/maxresdefault.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://i.ytimg.com/vi/sr397W9mmfk/maxresdefault.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="NovaNest Platform">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">គម្រោងនិស្សិត IT</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            NovaNest Platform៖ ការរចនាវេទិកា E-Market គំរូដោយក្រុមនិស្សិតជំនាញវិទ្យាសាស្ត្រកុំព្យូទ័រ
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            និស្សិតសាកលវិទ្យាល័យន័រតុន បានរួមគ្នាអភិវឌ្ឍគេហទំព័រពាណិជ្ជកម្មអនឡាញ ដែលមានចំណុចប្រទាក់ (UI) ឆ្លើយតបបានយ៉ាងល្អជាមួយគ្រប់ទម្រង់អេក្រង់។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">១ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការវិវត្តនៃប្រព័ន្ធ AI Large Language Models ក្នុងការជួយសរសេរកូដ និងវិភាគទិន្នន័យស្វ័យប្រវត្ត', 'បច្ចេកវិទ្យា AI ជំនាន់ថ្មីកំពុងផ្លាស់ប្តូរទម្រង់ការងាររបស់ Developer ដោយជួយកាត់បន្ថយពេលវេលាសរសេរកូដស្មុគស្មាញរហូតដល់ទៅ ៥០ភាគរយ។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSh2ABMIc6MXGZ5jAvfMGoD710njxDxi8fYsTpVMjNPtzsdLwQFDVYAjbl&s=10')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSh2ABMIc6MXGZ5jAvfMGoD710njxDxi8fYsTpVMjNPtzsdLwQFDVYAjbl&s=10" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="AI Technology">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">បញ្ញាសិប្បនិម្មិត</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            ការវិវត្តនៃប្រព័ន្ធ AI Large Language Models ក្នុងការជួយសរសេរកូដ និងវិភាគទិន្នន័យស្វ័យប្រវត្ត
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            បច្ចេកវិទ្យា AI ជំនាន់ថ្មីកំពុងផ្លាស់ប្តូរទម្រង់ការងាររបស់ Developer ដោយជួយកាត់បន្ថយពេលវេលាសរសេរកូដស្មុគស្មាញរហូតដល់ទៅ ៥០ភាគរយ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">១ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('វិធីសាស្ត្រពង្រឹងប្រព័ន្ធ Cyber Security សម្រាប់ការពារគេហទំព័រព័ត៌មានពីការវាយប្រហារ DDOS', 'អ្នកជំនាញបានណែនាំឱ្យមានការប្រើប្រាស់ប្រព័ន្ធ Cloud firewall និងការធ្វើបច្ចុប្បន្នភាព SSL កម្រិតខ្ពស់ដើម្បីការពារទិន្នន័យអ្នកប្រើប្រាស់ពីការគំរាមកំហែងខាងក្រៅ។', 'https://www.camcert.gov.kh/wp-content/uploads/2026/01/%E1%9E%9F%E1%9F%92%E1%9E%9C%E1%9F%82%E1%9E%84%E1%9E%99%E1%9E%9B%E1%9F%8B%E1%9E%A2%E1%9F%86%E1%9E%96%E1%9E%B8%E1%9E%82%E1%9F%84%E1%9E%9B%E1%9E%80%E1%9E%B6%E1%9E%9A%E1%9E%8E%E1%9F%8D%E1%9E%9F%E1%9E%93%E1%9F%92%E1%9E%8F%E1%9E%B7%E1%9E%9F%E1%9E%BB%E1%9E%81%E1%9E%9F%E1%9E%B6%E1%9E%99%E1%9E%94%E1%9F%90%E1%9E%9A-800x431.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://www.camcert.gov.kh/wp-content/uploads/2026/01/%E1%9E%9F%E1%9F%92%E1%9E%9C%E1%9F%82%E1%9E%84%E1%9E%99%E1%9E%9B%E1%9F%8B%E1%9E%A2%E1%9F%86%E1%9E%96%E1%9E%B8%E1%9E%82%E1%9F%84%E1%9E%9B%E1%9E%80%E1%9E%B6%E1%9E%9A%E1%9E%8E%E1%9F%8D%E1%9E%9F%E1%9E%93%E1%9F%92%E1%9E%8F%E1%9E%B7%E1%9E%9F%E1%9E%BB%E1%9E%81%E1%9E%9F%E1%9E%B6%E1%9E%99%E1%9E%94%E1%9F%90%E1%9E%9A-800x431.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Cyber Security">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">សន្តិសុខបណ្តាញ</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            វិធីសាស្ត្រពង្រឹងប្រព័ន្ធ Cyber Security សម្រាប់ការពារគេហទំព័រព័ត៌មានពីការវាយប្រហារ DDOS
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            អ្នកជំនាញបានណែនាំឱ្យមានការប្រើប្រាស់ប្រព័ន្ធ Cloud firewall និងការធ្វើបច្ចុប្បន្នភាព SSL កម្រិតខ្ពស់ដើម្បីការពារទិន្នន័យអ្នកប្រើប្រាស់។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">២ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការដំឡើងប្រព័ន្ធ Server រួមរបស់មហាវិទ្យាល័យដើម្បីគាំទ្រការស្រាវជ្រាវលើទិន្នន័យធំៗ Big Data', 'ហេដ្ឋារចនាសម្ព័ន្ធបណ្តាញថ្មីនេះ នឹងអនុញ្ញាតឱ្យនិស្សិតអាចដំណើរការកូដស្មុគស្មាញ និងដំណើរការពិសោធន៍ម៉ាស៊ីនបានលឿនជាងមុន។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbdiVnrIGu9painpmSrOyer314BiLLGSaJGfj98kQ5lqmFMp2fYr61Rac&s=10')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-amber-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbdiVnrIGu9painpmSrOyer314BiLLGSaJGfj98kQ5lqmFMp2fYr61Rac&s=10" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Network Center">
+                    </div>
+                    <div class="p-4 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-[10px] text-amber-500 font-bold uppercase tracking-wider">ហេដ្ឋារចនាសម្ព័ន្ធ</span>
+                        <h3 class="font-bold text-xs text-gray-100 group-hover:text-amber-400 transition line-clamp-2">
+                            ការដំឡើងប្រព័ន្ធ Server រួមរបស់មហាវិទ្យាល័យដើម្បីគាំទ្រការស្រាវជ្រាវលើទិន្នន័យធំៗ Big Data
+                        </h3>
+                        <p class="text-gray-400 text-[11px] line-clamp-2 font-light">
+                            ហេដ្ឋារចនាសម្ព័ន្ធបណ្តាញថ្មីនេះ នឹងអនុញ្ញាតឱ្យនិស្សិតអាចដំណើរការកូដស្មុគស្មាញ និងដំណើរការពិសោធន៍ម៉ាស៊ីនបានលឿនជាងមុន។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">៣ ថ្ងៃមុន</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sports-section" class="space-y-6">
+            <div class="border-b border-gray-800 pb-3 flex justify-between items-end">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1.5 h-6 bg-blue-500 rounded-full"></span> ព័ត៌មានកីឡាបាល់ទាត់សកលទាន់ហេតុការណ៍
+                </h2>
+                <a href="#more-sports" class="text-xs text-blue-500 hover:underline">មើលទាំងអស់</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div onclick="openNews('Messi បង្កើតកំណត់ត្រាថ្មីម្ដងទៀត តាមរយៈការស៊ុតបញ្ចូលទីពីចម្ងាយជួយក្រុមទទួលបានជ័យជម្នះ', 'ទម្រង់លេងដ៏អស្ចារ្យរបស់វីរបុរសបាល់ទាត់រូបនេះ បានធ្វើឱ្យអ្នកគាំទ្ររាប់ម៉ឺននាក់នៅក្នុងកីឡដ្ឋានស្រែកហ៊ោរកញ្ជ្រៀវពេញពេញមួយការប្រកួត។', 'https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/06/21/1782005530119_img_01785ec8.jpeg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-blue-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/06/21/1782005530119_img_01785ec8.jpeg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Messi Goal">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-blue-500 font-bold uppercase tracking-wider">លីគកំពូលអាមេរិក</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-blue-400 transition line-clamp-2">
+                            Messi បង្កើតកំណត់ត្រាថ្មីម្ដងទៀត តាមរយៈការស៊ុតបញ្ចូលទីពីចម្ងាយជួយក្រុមទទួលបានជ័យជម្នះ
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-2 font-light">
+                            ទម្រង់លេងដ៏អស្ចារ្យរបស់វីរបុរសបាល់ទាត់រូបនេះ បានធ្វើឱ្យអ្នកគាំទ្ររាប់ម៉ឺននាក់នៅក្នុងកីឡដ្ឋានស្រែកហ៊ោរកញ្ជ្រៀវពេញពេញមួយការប្រកួត។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">៣ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('Ronaldo បង្ហាញភាពជាអ្នកដឹកនាំដ៏មុតស្រួច ក្នុងការនាំយកពានរង្វាន់ធំជូនក្លឹបនាចុងរដូវកាល', 'ទោះបីជាមានវ័យកាន់តែជ្រេ តែខ្សែប្រយុទ្ធឆ្នើមរូបនេះនៅតែអាចរក្សាបាននូវកាយសម្បទារឹងមាំ និងសមត្ថភាពស៊ុតបាល់បញ្ចូលទីយ៉ាងច្បាស់ៗ។', 'https://image.thmeythomey.com/pictures/2026/05/20/image_6a0d3fb4e5b74.jpg')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-blue-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://image.thmeythomey.com/pictures/2026/05/20/image_6a0d3fb4e5b74.jpg" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Ronaldo Match">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-blue-500 font-bold uppercase tracking-wider">លីគកំពូលអាស៊ី</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-blue-400 transition line-clamp-2">
+                            Ronaldo បង្ហាញភាពជាអ្នកដឹកនាំដ៏មុតស្រួច ក្នុងការនាំយកពានរង្វាន់ធំជូនក្លឹបនាចុងរដូវកាល
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-2 font-light">
+                            ទោះបីជាមានវ័យកាន់តែជ្រេ តែខ្សែប្រយុទ្ធឆ្នើមរូបនេះនៅតែអាចរក្សាបាននូវកាយសម្បទារឹងមាំ និងសមត្ថភាពស៊ុតបាល់បញ្ចូលទីយ៉ាងច្បាស់ៗ។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">៥ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+                <div onclick="openNews('ការរៀបចំដ៏អស្ចារ្យសម្រាប់ព្រឹត្តិការណ៍វគ្គផ្តាច់ព្រ័ត្រពានរង្វាន់ជើងឯកអឺរ៉ុបនាសប្តាហ៍ក្រោយ', 'សំបុត្រចូលរួមទស្សនាត្រូវបានលក់អស់ក្នុងរយៈពេលត្រឹមតែប៉ុន្មាននាទីប៉ុណ្ណោះ ខណៈក្រុមខ្លាំងទាំងពីរត្រៀមខ្លួនរួចជាស្រេចដើម្បីដណ្ដើមពាន។', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6DrhjjFskbFMsmdsF5VuW2QLBgV7OHYKCdALDs5wWmu4JaNKBB7lx9HM&s=10')" 
+                     class="bg-gray-900 border border-gray-800 rounded-2xl overflow-hidden hover:border-blue-500/50 transition duration-300 group flex flex-col justify-between h-full shadow-lg cursor-pointer">
+                    <div class="relative aspect-video overflow-hidden bg-gray-950">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6DrhjjFskbFMsmdsF5VuW2QLBgV7OHYKCdALDs5wWmu4JaNKBB7lx9HM&s=10" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="Champions League">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <span class="text-[10px] text-blue-500 font-bold uppercase tracking-wider">ពានរង្វាន់អឺរ៉ុប</span>
+                        <h3 class="font-bold text-sm text-gray-100 group-hover:text-blue-400 transition line-clamp-2">
+                            ការរៀបចំដ៏អស្ចារ្យសម្រាប់ព្រឹត្តិការណ៍វគ្គផ្តាច់ព្រ័ត្រពានរង្វាន់ជើងឯកអឺរ៉ុបនាសប្តាហ៍ក្រោយ
+                        </h3>
+                        <p class="text-gray-400 text-xs line-clamp-2 font-light">
+                            សំបុត្រចូលរួមទស្សនាត្រូវបានលក់អស់ក្នុងរយៈពេលត្រឹមតែប៉ុន្មាននាទីប៉ុណ្ណោះ ខណៈក្រុមខ្លាំងទាំងពីរត្រៀមខ្លួនរួចជាស្រេចដើម្បីដណ្ដើមពាន។
+                        </p>
+                        <span class="text-[10px] text-gray-500 block pt-1">១២ ម៉ោងមុន</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="bg-gray-900 border border-gray-800 rounded-2xl p-6 md:p-10 shadow-2xl grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            
+            <div class="space-y-4">
+                <h2 class="text-xl md:text-2xl font-bold text-white flex items-center gap-2">
+                    <span class="w-1.5 h-6 bg-amber-500 rounded-full"></span> ទំនាក់ទំនង និងផ្តល់មតិកែលម្អ
+                </h2>
+                <p class="text-gray-400 text-xs md:text-sm leading-relaxed font-light">
+                    លោកអ្នកអាចផ្ញើជាមតិរិះគន់ ដើម្បីស្ថាបនា ឬសាកសួរព័ត៌មានបន្ថែមអំពីការចុះផ្សាយផ្សេងៗមកកាន់ក្រុមការងារព័ត៌មានឌីជីថល **NovaNest News** របស់យើងខ្ញុំបានគ្រប់ពេលវេលា។ ក្រុមការងារនឹងឆ្លើយតបទៅកាន់លោកអ្នកវិញក្នុងរយៈពេលយ៉ាងយូរ ២៤ម៉ោង។
+                </p>
+                
+                <div class="space-y-3 pt-2 text-xs md:text-sm text-gray-300">
+                    <div class="flex items-center gap-3">
+                        <span class="text-amber-500">📍</span>
+                        <span>សាកលវិទ្យាល័យន័រតុន (Norton University) រាជធានីភ្នំពេញ, កម្ពុជា។</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-amber-500">📧</span>
+                        <span>info@novanestnews.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <form action="#" method="POST" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1.5">ឈ្មោះពេញ</label>
+                        <input type="text" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-amber-500 transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-400 mb-1.5">អ៊ីមែល</label>
+                        <input type="email" placeholder="បញ្ចូលអ៊ីមែលរបស់អ្នក" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-amber-500 transition">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-gray-400 mb-1.5">សារ ឬមតិយោបល់</label>
+                    <textarea rows="4" placeholder="សរសេរអត្ថបទសាររបស់អ្នកនៅទីនេះ..." class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2.5 text-xs text-gray-200 focus:outline-none focus:border-amber-500 transition resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-gray-950 font-bold text-xs py-3 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
+                    ផ្ញើសារចេញ
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                </button>
+            </form>
+        </section>
+
+    </main> 
+
+    <footer class="bg-gray-900 border-t border-gray-800 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="space-y-3">
+                <span class="text-lg font-extrabold bg-gradient-to-r from-amber-400 to-amber-600 bg-clip-text text-transparent tracking-widest">
+                    NOVANEST NEWS
+                </span>
+                <p class="text-gray-500 text-xs font-light leading-relaxed">
+                    បណ្តាញព័ត៌មានឌីជីថលឈានមុខគេ ដែលផ្តល់ជូននូវព័ត៌មានជាតិ អន្តរជាតិ យោធា បច្ចេកវិទ្យា និងកីឡា ទាន់ហេតុការណ៍ លឿនរហ័ស ជាក់លាក់ និងគួរឱ្យទុកចិត្តបំផុត។
+                </p>
+            </div>
+
+            <div class="space-y-2">
+                <h4 class="text-xs font-bold text-amber-400 uppercase tracking-wider">ផ្នែកព័ត៌មានពេញនិយម</h4>
+                <div class="grid grid-cols-2 gap-2 text-xs text-gray-400 font-medium">
+                    <a href="#hero-section" class="hover:text-amber-400 transition">ព័ត៌មានជាតិពិសេស</a>
+                    <a href="#diplomacy-section" class="hover:text-amber-400 transition">នយោបាយការទូត</a>
+                    <a href="#military-section" class="hover:text-amber-400 transition">យោធាសន្តិសុខ</a>
+                    <a href="#economy-section" class="hover:text-amber-400 transition">សេដ្ឋកិច្ចពិភពលោក</a>
+                    <a href="#tech-section" class="hover:text-amber-400 transition">បច្ចេកវិទ្យាឌីជីថល</a>
+                    <a href="#sports-section" class="hover:text-amber-400 transition">កីឡាបាល់ទាត់</a>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <h4 class="text-xs font-bold text-amber-400 uppercase tracking-wider">តាមដានពួកយើងលើបណ្តាញសង្គម</h4>
+                <div class="flex gap-4 text-xs text-gray-400 font-light">
+                    <a href="#" class="hover:text-amber-400 transition">Facebook</a>
+                    <a href="#" class="hover:text-amber-400 transition">Telegram</a>
+                    <a href="#" class="hover:text-amber-400 transition">YouTube</a>
+                    <a href="#" class="hover:text-amber-400 transition">TikTok</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-800/60 py-4 text-center text-[11px] text-gray-500">
+            <p>&copy; 2026 បណ្តាញព័ត៌មានឌីជីថល NovaNest News. រក្សាសិទ្ធិគ្រប់យ៉ាង។ រចនាឡើងដោយក្រុមនិស្សិត Norton University។</p>
+        </div>
+    </footer>
+
+    <div id="newsModal" class="fixed inset-0 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4 z-50 transition-all duration-300">
+        <div class="bg-gray-900 border border-gray-800 max-w-2xl w-full rounded-2xl overflow-hidden shadow-2xl transform scale-95 transition-transform duration-300 flex flex-col max-h-[90vh]">
+            <div class="p-4 bg-gray-950 border-b border-gray-800 flex justify-between items-center flex-shrink-0">
+                <span class="text-[10px] bg-amber-500 text-gray-950 px-2.5 py-0.5 rounded font-bold uppercase tracking-wider">ផ្ទាំងអានព័ត៌មានលម្អិត</span>
+                <button onclick="closeModal()" class="text-gray-400 hover:text-white text-2xl font-semibold transition focus:outline-none">&times;</button>
+            </div>
+            <div class="p-6 overflow-y-auto space-y-5 flex-grow">
+                <div class="w-full aspect-video rounded-xl overflow-hidden bg-gray-950 border border-gray-800 shadow-inner">
+                    <img id="modalImage" src="" class="w-full h-full object-cover" alt="News Image">
+                </div>
+                <h3 id="modalTitle" class="text-xl font-bold text-white leading-tight bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+                    ចំណងជើងព័ត៌មាន
+                </h3>
+                <div class="h-[1px] bg-gray-800 w-full"></div>
+                <p id="modalContent" class="text-gray-300 text-sm font-light leading-relaxed text-justify whitespace-pre-line">
+                    ខ្លឹមសារព័ត៌មានលម្អិត...
+                </p>
+            </div>
+            <div class="p-4 bg-gray-950 border-t border-gray-800 text-right flex-shrink-0">
+                <button onclick="closeModal()" class="bg-amber-500 hover:bg-amber-600 text-gray-950 font-bold text-xs px-5 py-2 rounded-xl transition shadow-lg">
+                    បិទផ្ទាំងអាន
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openNews(title, content, imageUrl) {
+            const modal = document.getElementById('newsModal');
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalContent').innerText = content;
+            
+            // បញ្ចូលរូបភាពទៅកាន់ Modal
+            const modalImg = document.getElementById('modalImage');
+            if(imageUrl) {
+                modalImg.src = imageUrl;
+                modalImg.parentElement.classList.remove('hidden');
+            } else {
+                modalImg.parentElement.classList.add('hidden');
+            }
+            
+            // បើកបង្ហាញផ្ទាំង Modal
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden'; // ចាក់សោរកុំឱ្យអូសទំព័រក្រោយ
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('newsModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto'; // បើកឱ្យអូសទំព័រធម្មតាវិញ
+        }
+
+        // ចុចលើផ្ទៃខ្មៅខាងក្រៅប្រអប់ដើម្បីបិទ
+        window.onclick = function(event) {
+            const modal = document.getElementById('newsModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+
+</body>
+</html>
